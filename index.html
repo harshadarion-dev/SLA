@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sri Lakshmi Ammavari Catering Services, managed by G. Harsha. Authentic Guntur-style Andhra vegetarian and non-vegetarian catering for weddings, receptions, birthdays and all occasions. Continuing a legacy of three generations.">
+  <meta property="og:title" content="Sri Lakshmi Ammavari Catering Services | Authentic Guntur Andhra Catering">
+  <meta property="og:description" content="Traditional Guntur-style Andhra catering managed by G. Harsha. Veg & Non-Veg catering for weddings, receptions, birthdays and all occasions. A legacy of three generations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="index.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: '#800000',
+            burgundy: '#650000',
+            gold: '#D4AF37',
+            'light-gold': '#F5D77A',
+            cream: '#FFF8E7',
+            'dark-text': '#33251C',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['"Poppins"', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold': '0 0 20px rgba(212, 175, 55, 0.35)',
+            'maroon': '0 4px 20px rgba(128, 0, 0, 0.15)',
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Section gold border decoration */
+    .section-border {
+      position: relative;
+    }
+    .section-border::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 92%;
+      height: 6px;
+      background: linear-gradient(to right, transparent, #D4AF37, transparent);
+      opacity: 0.6;
+    }
+
+    /* Ornamental corner accents */
+    .corner-accent {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border: 2px solid #D4AF37;
+      opacity: 0.4;
+    }
+    .corner-accent.tl { top: 0; left: 0; border-right: none; border-bottom: none; }
+    .corner-accent.tr { top: 0; right: 0; border-left: none; border-bottom: none; }
+    .corner-accent.bl { bottom: 0; left: 0; border-right: none; border-top: none; }
+    .corner-accent.br { bottom: 0; right: 0; border-left: none; border-top: none; }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+    .reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.15s; }
+    .reveal-delay-2 { transition-delay: 0.3s; }
+    .reveal-delay-3 { transition-delay: 0.45s; }
+
+    /* Active navigation link */
+    .nav-active {
+      color: #800000 !important;
+    }
+
+    /* Image placeholder fallback styling */
+    .img-placeholder {
+      background: #F5D77A;
+      color: #800000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+    }
+
+    /* Mobile menu slide animation */
+    #mobileMenu {
+      max-height: 0;
+      opacity: 0;
+      transition: max-height 0.35s ease, opacity 0.25s ease;
+      overflow: hidden;
+    }
+    #mobileMenu.is-open {
+      max-height: 32rem;
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
+    /* Back to top */
+    #backToTop {
+      transition: all 0.3s ease;
+    }
+
+    /* Focus styles for keyboard accessibility */
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #D4AF37;
+      outline-offset: 2px;
+    }
+
+    /* Portrait frame */
+    .portrait-frame {
+      position: relative;
+      overflow: hidden;
+    }
+    .portrait-frame { border: 1px solid rgba(212, 175, 55, .65); border-radius: 1rem; padding: .5rem; background: #fffdf5; }
+  </style>
+</head>
+<body class="bg-cream text-dark-text antialiased selection:bg-gold selection:text-dark-text">
+
+  <!-- ========================= NAVIGATION ========================= -->
+  <nav id="navbar" class="fixed top-0 w-full z-[60] bg-white/80 backdrop-blur-md border-b border-gold/20 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 md:h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-3 group cursor-pointer" aria-label="Sri Lakshmi Ammavari Catering Services - Home">
+          <img src="assets/logo.png" alt="Sri Lakshmi Ammavari Catering Services logo" class="w-[76px] h-[50px] object-cover object-center rounded-md border border-gold/40 shadow-sm flex-shrink-0">
+          <span class="font-display font-bold text-lg sm:text-xl md:text-2xl text-dark-text tracking-tight leading-tight">Sri Lakshmi Ammavari<span class="block text-[10px] sm:text-xs font-body font-medium tracking-wide text-maroon">Catering Services</span></span>
+        </a>
+
+        <!-- Desktop navigation -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="nav-link text-dark-text font-medium text-sm md:text-base hover:text-maroon transition-colors px-3 py-2" data-section="home">Home</a>
+          <a href="#services" class="nav-link text-dark-text font-medium text-sm md:text-base hover:text-maroon transition-colors px-3 py-2" data-section="services">Services</a>
+          <a href="#about" class="nav-link text-dark-text font-medium text-sm md:text-base hover:text-maroon transition-colors px-3 py-2" data-section="about">About Us</a>
+          <a href="#faq" class="nav-link text-dark-text font-medium text-sm md:text-base hover:text-maroon transition-colors px-3 py-2" data-section="faq">FAQ</a>
+          <a href="#contact" class="nav-link text-dark-text font-medium text-sm md:text-base hover:text-maroon transition-colors px-3 py-2" data-section="contact">Contact</a>
+          <a href="https://wa.me/919949292563" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-gold text-dark-text rounded-full font-semibold shadow-gold hover:bg-[#b8860b] hover:text-dark-text transition-all flex items-center gap-2">
+            <i class="fab fa-whatsapp text-sm md:text-base"></i>
+            <span class="hidden sm:inline">WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button id="mobileMenuBtn" class="md:hidden p-2 text-dark-text hover:text-maroon transition-colors rounded-lg" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden bg-white border-b border-gold/20">
+      <div class="px-4 py-4 space-y-3">
+        <a href="#home" class="mobile-link block py-3 text-dark-text font-medium border-b border-gold/10 last:border-0 hover:text-maroon transition-colors" data-section="home">Home</a>
+        <a href="#services" class="mobile-link block py-3 text-dark-text font-medium border-b border-gold/10 last:border-0 hover:text-maroon transition-colors" data-section="services">Services</a>
+        <a href="#about" class="mobile-link block py-3 text-dark-text font-medium border-b border-gold/10 last:border-0 hover:text-maroon transition-colors" data-section="about">About Us</a>
+        <a href="#faq" class="mobile-link block py-3 text-dark-text font-medium border-b border-gold/10 last:border-0 hover:text-maroon transition-colors" data-section="faq">FAQ</a>
+        <a href="#contact" class="mobile-link block py-3 text-dark-text font-medium border-b border-gold/10 last:border-0 hover:text-maroon transition-colors" data-section="contact">Contact</a>
+        <a href="https://wa.me/919949292563" target="_blank" rel="noopener noreferrer" class="block py-3.5 bg-gold text-dark-text rounded-lg font-semibold text-center shadow-gold hover:bg-[#b8860b] transition-all">
+          <i class="fab fa-whatsapp mr-2"></i> WhatsApp Enquiry
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================= HOME / HERO ========================= -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-cream section-border pt-20 pb-20">
+    <div class="absolute inset-0 border-8 border-gold/25 pointer-events-none -z-10"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <!-- Hero content -->
+        <div class="space-y-6 reveal reveal-delay-1 order-2 lg:order-1">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 bg-maroon/10 text-maroon rounded-full text-xs sm:text-sm font-semibold border border-maroon/20 uppercase tracking-wider">
+            <i class="fas fa-leaf"></i> Authentic Guntur Andhra Catering
+          </div>
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl text-dark-text leading-tight mb-2">
+            Authentic Guntur Taste,<br>
+            <span class="text-maroon italic">Traditional Andhra Hospitality</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-dark-text/80 max-w-lg leading-relaxed">
+            Bringing generations of traditional cooking and heartfelt hospitality to your weddings, celebrations and special occasions.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 mt-6">
+            <a href="#services" class="px-8 py-4 bg-maroon text-white rounded-lg font-semibold text-lg hover:bg-burgundy transition-all flex items-center justify-center gap-2 shadow-md hover:shadow-gold transform hover:-translate-y-1">
+              Explore Our Catering Services <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20catering%20services.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="px-8 py-4 bg-[#25D366] text-white rounded-lg font-semibold text-lg hover:bg-[#1eb758] transition-all flex items-center justify-center gap-2 shadow-lg hover:shadow-[#25D366]/40 transform hover:-translate-y-1">
+              <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero image -->
+        <div class="relative order-1 lg:order-2 reveal reveal-delay-2">
+          <div class="absolute inset-3 bg-gold/25 rounded-[2rem] blur-2xl"></div>
+          <div class="relative rounded-2xl border border-gold/60 bg-[#f5e8c5] p-2 shadow-2xl shadow-maroon/15">
+            <img
+              id="heroImg"
+              src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_800/d5534686b388212695dd4db57350eeb5"
+              alt="Traditional Andhra vegetarian meal served on a banana leaf"
+              class="relative rounded-xl border-2 border-gold/80 w-full h-[280px] sm:h-[340px] lg:h-[520px] object-contain lg:object-cover bg-cream lazy"
+              loading="lazy"
+              decoding="async"
+              onerror="this.style.display='none'; this.parentElement.parentElement.querySelector('.img-placeholder').classList.remove('hidden')"
+            >
+            <div class="img-placeholder hidden absolute inset-2 rounded-xl flex-col gap-2">
+              <i class="fas fa-utensils text-4xl"></i><div>Traditional Andhra Meal</div>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center justify-center gap-2 text-maroon text-xs sm:text-sm font-semibold tracking-wide">
+            <i class="fas fa-leaf text-gold"></i><span>Guntur flavours • Banana-leaf tradition</span><i class="fas fa-leaf text-gold"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Home category highlights: Veg and Non-Veg -->
+  <section class="bg-white py-16 border-y border-gold/20 section-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal reveal-delay-1">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-4">Traditional Guntur Catering</h2>
+        <p class="text-dark-text/70 max-w-2xl mx-auto">Authentic vegetarian and non-vegetarian Andhra meals, prepared with generations of family tradition.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 reveal reveal-delay-2">
+        <!-- Vegetarian category -->
+        <div class="bg-cream p-8 lg:p-12 rounded-2xl border border-gold/20 relative overflow-hidden corner-accent-group">
+          <div class="corner-accent tl"></div>
+          <div class="corner-accent br"></div>
+          <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-center">
+            <div class="lg:w-1/2">
+              <img
+                src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/d5534686b388212695dd4db57350eeb5"
+                alt="Traditional Andhra vegetarian thali on banana leaf with pappu, pachadi, rice and papad"
+                class="w-full h-[400px] rounded-xl object-cover shadow-lg lazy"
+                loading="lazy"
+                decoding="async"
+                onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')"
+              >
+              <div class="img-placeholder hidden absolute inset-0 rounded-xl border-4 border-gold flex items-center justify-center">
+                <i class="fas fa-carrot text-4xl text-gold mb-2"></i><div>Vegetarian Meal</div>
+              </div>
+            </div>
+            <div class="lg:w-1/2 flex flex-col justify-center">
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-dark-text mb-4">Traditional Veg Meals</h3>
+              <p class="text-dark-text/80 text-lg leading-relaxed mb-6">
+                Authentic Guntur-style vegetarian meals served on banana leaves. Steamed rice, guntur-style pappu, tomato pappu, gongura pachadi, avakaya mango pickle, gutti vankaya curry, bendakaya fry, sambar, rasam, curd rice, traditional papad, vadiyalu and Andhra sweets.
+              </p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Traditional%20Veg%20Meals%20catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-maroon text-white rounded-lg font-semibold hover:bg-burgundy transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire Veg Catering
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Non-Vegetarian category -->
+        <div class="bg-white p-8 lg:p-12 rounded-2xl border-2 border-gold relative overflow-hidden corner-accent-group">
+          <div class="corner-accent tr"></div>
+          <div class="corner-accent bl"></div>
+          <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-center">
+            <div class="lg:w-1/2 flex flex-col justify-center">
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-dark-text mb-4">Authentic Non-Veg Meals</h3>
+              <p class="text-dark-text/80 text-lg leading-relaxed mb-6">
+                Spicy Guntur-style non-vegetarian preparations including Andhra chicken curry, Guntur chicken fry, chicken pulao, traditional chicken biryani, Andhra mutton curry, mutton fry, fish pulusu, Andhra fish fry and prawn curry.
+              </p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Authentic%20Non-Veg%20Meals%20catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-gold text-dark-text rounded-lg font-semibold hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire Non-Veg Catering
+              </a>
+            </div>
+            <div class="lg:w-1/2">
+              <img
+                src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2025/9/6/f10dab3f-011d-423c-8eb5-aaf3bdb793de_e66d3083-ce09-4262-a790-40570eaf6c5e.jpg"
+                alt="Authentic Andhra non-vegetarian meal with chicken biryani and curry"
+                class="w-full h-[400px] rounded-xl object-cover shadow-lg lazy"
+                loading="lazy"
+                decoding="async"
+                onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')"
+              >
+              <div class="img-placeholder hidden absolute inset-0 rounded-xl border-4 border-gold flex items-center justify-center">
+                <i class="fas fa-drumstick-bite text-4xl text-gold mb-2"></i><div>Non-Veg Meal</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium food showcase -->
+  <section id="food-showcase" class="bg-cream py-20 section-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal reveal-delay-1">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-4">Premium Food Showcase</h2>
+        <p class="text-dark-text/70 max-w-2xl mx-auto">Authentic Guntur-style Andhra cuisine, traditionally presented.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-2">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/d5534686b388212695dd4db57350eeb5" alt="Andhra vegetarian thali on banana leaf" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+            <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-leaf text-3xl text-gold"></i></div>
+            <div class="absolute top-4 left-4 bg-maroon/90 text-white px-3 py-1.5 rounded-lg text-xs font-semibold backdrop-blur-sm">Veg Thali</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display font-bold text-lg text-dark-text mb-1">Traditional Veg Thali</h3>
+            <p class="text-dark-text/70 text-xs">Pappu, pachadi, rice, papad on banana leaf.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-3">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.slurrp.com/prodarticles/cx6ogpux0g4.webp" alt="Andhra chicken biryani with traditional accompaniments" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+            <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-drumstick-bite text-3xl text-gold"></i></div>
+            <div class="absolute top-4 left-4 bg-burgundy/90 text-white px-3 py-1.5 rounded-lg text-xs font-semibold backdrop-blur-sm">Chicken Biryani</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display font-bold text-lg text-dark-text mb-1">Chicken Biryani</h3>
+            <p class="text-dark-text/70 text-xs">Traditional Guntur-style dum biryani.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-2">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/RX_THUMBNAIL/IMAGES/VENDOR/2024/5/22/039df707-d549-42e5-a447-4ec58329056a_877198.jpg" alt="Traditional Indian mutton curry served in a bowl" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+            <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-utensils text-3xl text-gold"></i></div>
+            <div class="absolute top-4 left-4 bg-maroon/90 text-white px-3 py-1.5 rounded-lg text-xs font-semibold backdrop-blur-sm">Mutton Curry</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display font-bold text-lg text-dark-text mb-1">Andhra Mutton Curry</h3>
+            <p class="text-dark-text/70 text-xs">Spicy traditional mutton preparation.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-3">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.slurrp.com/prod/recipe_images/better-butter/andhra-fish-pulusu_4CRF4JUY4C4NR22W2JWR.webp?height=900&impolicy=slurrp-20210601&q=75&width=1200" alt="Andhra fish pulusu, a traditional tangy fish curry" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+            <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-fish text-3xl text-gold"></i></div>
+            <div class="absolute top-4 left-4 bg-burgundy/90 text-white px-3 py-1.5 rounded-lg text-xs font-semibold backdrop-blur-sm">Fish Pulusu</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-display font-bold text-lg text-dark-text mb-1">Andhra Fish Pulusu</h3>
+            <p class="text-dark-text/70 text-xs">Tangy fish curry simmered with tamarind and Andhra spices.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us" class="bg-maroon py-16 section-border relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 10% 20%, #D4AF37 0%, transparent 40%), radial-gradient(circle at 90% 80%, #F5D77A 0%, transparent 40%);"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-12 reveal reveal-delay-1">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-gold mb-4">Why Choose Us</h2>
+        <p class="text-cream/90 max-w-2xl mx-auto">Tradition, quality and hospitality — served with care.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-burgundy/40 p-8 rounded-2xl border border-gold/30 hover:border-gold transition-colors reveal reveal-delay-2">
+          <div class="w-12 h-12 rounded-full bg-gold text-dark-text flex items-center justify-center text-xl font-bold mb-5 shadow-lg">1</div>
+          <h3 class="font-display font-bold text-xl text-cream mb-3">Three Generations</h3>
+          <p class="text-cream/80 text-sm leading-relaxed">A family catering legacy spanning three generations of dedication and traditional cooking.</p>
+        </div>
+        <div class="bg-burgundy/40 p-8 rounded-2xl border border-gold/30 hover:border-gold transition-colors reveal reveal-delay-3">
+          <div class="w-12 h-12 rounded-full bg-gold text-dark-text flex items-center justify-center text-xl font-bold mb-5 shadow-lg">2</div>
+          <h3 class="font-display font-bold text-xl text-cream mb-3">Authentic Andhra Cuisine</h3>
+          <p class="text-cream/80 text-sm leading-relaxed">Genuine Guntur-style vegetarian and non-vegetarian dishes, traditionally prepared.</p>
+        </div>
+        <div class="bg-burgundy/40 p-8 rounded-2xl border border-gold/30 hover:border-gold transition-colors reveal">
+          <div class="w-12 h-12 rounded-full bg-gold text-dark-text flex items-center justify-center text-xl font-bold mb-5 shadow-lg">3</div>
+          <h3 class="font-display font-bold text-xl text-cream mb-3">Managed by G. Harsha</h3>
+          <p class="text-cream/80 text-sm leading-relaxed">Carrying forward the family legacy with the same commitment to every celebration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SERVICES ========================= -->
+  <section id="services" class="bg-cream py-20 section-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal reveal-delay-1">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-4">Our Catering Services</h2>
+        <p class="text-dark-text/70 max-w-2xl mx-auto">Traditional Guntur-style Andhra catering for every occasion, vegetarian and non-vegetarian.</p>
+      </div>
+
+      <!-- Vegetarian Catering Category -->
+      <div class="mb-16 reveal reveal-delay-2">
+        <h3 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-8 text-center lg:text-left">Vegetarian Catering</h3>
+        <p class="text-dark-text/70 text-center lg:text-left max-w-2xl mx-auto lg:mx-0 mb-12">Traditional Guntur-style vegetarian meals served on banana leaves, featuring authentic Andhra flavours.</p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal" data-service="Veg Thali Catering">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/d5534686b388212695dd4db57350eeb5" alt="Traditional Andhra vegetarian thali on banana leaf" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+              <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-leaf text-4xl text-gold"></i></div>
+              <div class="absolute top-4 left-4 bg-maroon/90 text-white px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur-sm">Veg Thali</div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display font-bold text-xl text-dark-text mb-2">Traditional Veg Thali</h3>
+              <p class="text-dark-text/70 text-sm mb-5">Authentic Andhra vegetarian meal on banana leaf with pappu, pachadi, rice, papad, pickle and sweets.</p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Traditional%20Veg%20Thali%20catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-5 py-2.5 bg-gold text-dark-text rounded-lg font-semibold text-sm hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+          <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-3" data-service="Veg Wedding Catering">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/d5534686b388212695dd4db57350eeb5" alt="Vegetarian wedding catering Andhra style" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+              <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-ring text-4xl text-gold"></i></div>
+              <div class="absolute top-4 left-4 bg-maroon/90 text-white px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur-sm">Veg Wedding</div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display font-bold text-xl text-dark-text mb-2">Vegetarian Wedding Catering</h3>
+              <p class="text-dark-text/70 text-sm mb-5">Traditional vegetarian thalis and festive feasts for Andhra wedding celebrations.</p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Vegetarian%20Wedding%20Catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-5 py-2.5 bg-gold text-dark-text rounded-lg font-semibold text-sm hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+          <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal" data-service="Veg Family Catering">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/d5534686b388212695dd4db57350eeb5" alt="Vegetarian family function catering" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+              <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-users text-4xl text-gold"></i></div>
+              <div class="absolute top-4 left-4 bg-maroon/90 text-white px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur-sm">Veg Family</div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display font-bold text-xl text-dark-text mb-2">Vegetarian Family Functions</h3>
+              <p class="text-dark-text/70 text-sm mb-5">Authentic vegetarian catering for family get-togethers and celebrations.</p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Vegetarian%20Family%20Functions%20catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-5 py-2.5 bg-gold text-dark-text rounded-lg font-semibold text-sm hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Non-Vegetarian Catering Category -->
+      <div class="mb-16 reveal reveal-delay-3">
+        <h3 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-8 text-center lg:text-left">Non-Vegetarian Catering</h3>
+        <p class="text-dark-text/70 text-center lg:text-left max-w-2xl mx-auto lg:mx-0 mb-12">Authentic Andhra chicken, mutton, fish and prawn preparations, Guntur-style.</p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal" data-service="Non-Veg Thali Catering">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2025/9/6/f10dab3f-011d-423c-8eb5-aaf3bdb793de_e66d3083-ce09-4262-a790-40570eaf6c5e.jpg" alt="Andhra non-vegetarian thali with chicken and mutton" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+              <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-drumstick-bite text-4xl text-gold"></i></div>
+              <div class="absolute top-4 left-4 bg-burgundy/90 text-white px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur-sm">Non-Veg Thali</div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display font-bold text-xl text-dark-text mb-2">Traditional Non-Veg Thali</h3>
+              <p class="text-dark-text/70 text-sm mb-5">Authentic Guntur-style non-vegetarian meal with chicken, mutton, fish or prawn preparations.</p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Traditional%20Non-Veg%20Thali%20catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-5 py-2.5 bg-gold text-dark-text rounded-lg font-semibold text-sm hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+          <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-2" data-service="Non-Veg Wedding Catering">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.slurrp.com/prodarticles/cx6ogpux0g4.webp" alt="Non-vegetarian wedding catering Andhra style" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+              <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-ring text-4xl text-gold"></i></div>
+              <div class="absolute top-4 left-4 bg-burgundy/90 text-white px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur-sm">Non-Veg Wedding</div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display font-bold text-xl text-dark-text mb-2">Non-Vegetarian Wedding Catering</h3>
+              <p class="text-dark-text/70 text-sm mb-5">Traditional Andhra non-vegetarian feasts for wedding celebrations.</p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Non-Vegetarian%20Wedding%20Catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-5 py-2.5 bg-gold text-dark-text rounded-lg font-semibold text-sm hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+          <article class="bg-white rounded-2xl overflow-hidden border border-gold/15 shadow-md hover:shadow-lg transition-all group reveal reveal-delay-3" data-service="Non-Veg Reception Catering">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2025/9/6/f10dab3f-011d-423c-8eb5-aaf3bdb793de_e66d3083-ce09-4262-a790-40570eaf6c5e.jpg" alt="Non-vegetarian reception catering" class="w-full h-full object-cover lazy" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')">
+              <div class="img-placeholder hidden absolute inset-0 flex items-center justify-center"><i class="fas fa-glass-cheers text-4xl text-gold"></i></div>
+              <div class="absolute top-4 left-4 bg-burgundy/90 text-white px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur-sm">Non-Veg Reception</div>
+            </div>
+            <div class="p-6">
+              <h3 class="font-display font-bold text-xl text-dark-text mb-2">Non-Vegetarian Reception Catering</h3>
+              <p class="text-dark-text/70 text-sm mb-5">Authentic Andhra non-vegetarian dishes for wedding receptions and post-ceremony gatherings.</p>
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20Non-Vegetarian%20Reception%20Catering.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-5 py-2.5 bg-gold text-dark-text rounded-lg font-semibold text-sm hover:bg-[#b8860b] transition-all">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Event Services -->
+      <div class="reveal reveal-delay-1">
+        <h3 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-8 text-center lg:text-left">Events We Serve</h3>
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20wedding.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Weddings"><i class="fas fa-ring group-hover:text-white transition-colors mr-2"></i>Weddings</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20reception.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Receptions"><i class="fas fa-glass-cheers group-hover:text-white transition-colors mr-2"></i>Receptions</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20birthday.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Birthdays"><i class="fas fa-birthday-cake group-hover:text-white transition-colors mr-2"></i>Birthdays</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20corporate%20event.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Corporate"><i class="fas fa-user-tie group-hover:text-white transition-colors mr-2"></i>Corporate</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20housewarming%20ceremony.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Housewarming"><i class="fas fa-home group-hover:text-white transition-colors mr-2"></i>Housewarming</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20religious%20function.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Religious"><i class="fas fa-praying-hands group-hover:text-white transition-colors mr-2"></i>Religious</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20festival.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Festivals"><i class="fas fa-tree group-hover:text-white transition-colors mr-2"></i>Festivals</a>
+          <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20catering%20for%20my%20family%20celebration.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="event-chip px-5 py-3 border-2 border-gold/30 rounded-xl text-dark-text font-medium hover:bg-maroon hover:text-white hover:border-maroon transition-all group inline-flex items-center justify-center text-center" aria-label="Enquire about Family Functions"><i class="fas fa-users group-hover:text-white transition-colors mr-2"></i>Family Functions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= ABOUT US ========================= -->
+  <section id="about" class="bg-cream py-20 section-border relative overflow-hidden">
+    <div class="corner-accent tl"></div>
+    <div class="corner-accent br"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="hidden lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+        <!-- Left: Portrait (Desktop) -->
+        <div class="order-2 lg:order-1 reveal reveal-delay-1">
+          <div class="portrait-frame w-full max-w-md mx-auto mb-8">
+            <img
+              id="fatherPortrait"
+              src="assets/father-portrait.png"
+              alt="Sri Lakshmi Ammavari Catering Services legacy artwork featuring current manager G. Harsha"
+              class="w-full h-auto rounded-xl shadow-xl border-4 border-gold object-contain lazy"
+              loading="lazy"
+              decoding="async"
+              onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder').classList.remove('hidden')"
+            >
+            <div class="img-placeholder hidden w-full h-[300px] rounded-xl border-4 border-gold flex items-center justify-center flex-col">
+              <i class="fas fa-image text-4xl text-gold mb-4"></i><div class="text-dark-text font-display font-bold text-center px-6">The family’s original photograph will be added here</div>
+            </div>
+          </div>
+          <p class="text-center text-dark-text/70 text-sm">Legacy artwork featuring current manager G. Harsha. The founder’s original photograph can replace it when supplied.</p>
+        </div>
+
+        <!-- Right: Story (Desktop) -->
+        <div class="order-1 lg:order-2 reveal reveal-delay-2">
+          <div class="inline-flex items-center gap-2 px-5 py-2 bg-maroon/10 text-maroon rounded-full text-sm font-semibold border border-maroon/20 mb-6">
+            <i class="fas fa-birthday-cake"></i> Family Legacy
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-6 leading-tight">
+            A Legacy of Three Generations
+          </h2>
+          <p class="text-dark-text/80 text-lg leading-relaxed mb-6">
+            Sri Lakshmi Ammavari Catering Services carries forward a family tradition of catering spanning three generations.
+          </p>
+          <p class="text-dark-text/80 text-lg leading-relaxed mb-6">
+            Built on the values of dedication, traditional cooking and heartfelt hospitality, our family has proudly served people through memorable celebrations and special occasions.
+          </p>
+          <p class="text-dark-text/80 text-lg leading-relaxed mb-6">
+            Our journey represents generations of experience, a passion for authentic Andhra cuisine and a commitment to making every occasion special.
+          </p>
+          <p class="text-dark-text/80 text-lg leading-relaxed mb-6">
+            Our catering experience includes serving large gatherings of up to 10,000 people, reflecting our family’s journey in catering and event hospitality.
+          </p>
+          <p class="text-dark-text/80 text-lg leading-relaxed mb-8">
+            Today, G. Harsha continues this family legacy, carrying forward the values and vision of his late father while building the next chapter of Sri Lakshmi Ammavari Catering Services.
+          </p>
+
+          <!-- Highlights -->
+          <div class="grid sm:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl border border-gold/20 shadow-sm">
+              <div class="w-10 h-10 rounded-full bg-gold text-dark-text flex items-center justify-center text-xl font-bold mb-4 shadow-lg">1</div>
+              <h4 class="font-display font-bold text-lg text-dark-text mb-2">Three Generations</h4>
+              <p class="text-dark-text/70 text-sm">Catering heritage spanning three generations of family tradition.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-gold/20 shadow-sm">
+              <div class="w-10 h-10 rounded-full bg-gold text-dark-text flex items-center justify-center text-xl font-bold mb-4 shadow-lg">2</div>
+              <h4 class="font-display font-bold text-lg text-dark-text mb-2">Up to 10,000 Guests</h4>
+              <p class="text-dark-text/70 text-sm">Experience serving large gatherings of up to 10,000 people.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-gold/20 shadow-sm">
+              <div class="w-10 h-10 rounded-full bg-gold text-dark-text flex items-center justify-center text-xl font-bold mb-4 shadow-lg">3</div>
+              <h4 class="font-display font-bold text-lg text-dark-text mb-2">Managed by G. Harsha</h4>
+              <p class="text-dark-text/70 text-sm">Carrying forward the values and vision of his late father.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile layout: Portrait first, then story, then highlights -->
+      <div class="lg:hidden reveal reveal-delay-1 space-y-8">
+        <div class="portrait-frame w-full max-w-md mx-auto">
+          <img
+            id="fatherPortraitMobile"
+            src="assets/father-portrait.png"
+            alt="Sri Lakshmi Ammavari Catering Services legacy artwork featuring current manager G. Harsha"
+            class="w-full h-auto rounded-xl shadow-xl border-4 border-gold object-contain lazy"
+            loading="lazy"
+            decoding="async"
+            style="aspect-ratio: 4 / 5;"
+            onerror="this.style.display='none'; this.parentElement.querySelector('.img-placeholder-mobile').classList.remove('hidden')"
+          >
+          <div class="img-placeholder-mobile hidden w-full h-[400px] rounded-2xl border-4 border-gold flex items-center justify-center flex-col">
+            <i class="fas fa-image text-4xl text-gold mb-4"></i><div class="text-dark-text font-display font-bold text-center px-6">The family’s original photograph will be added here</div>
+          </div>
+        </div>
+        <div class="text-center space-y-4">
+          <div class="inline-flex items-center gap-2 px-5 py-2 bg-maroon/10 text-maroon rounded-full text-sm font-semibold border border-maroon/20 inline-block">
+            <i class="fas fa-birthday-cake"></i> Family Legacy
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-4 leading-tight">
+            A Legacy of Three Generations
+          </h2>
+          <p class="text-dark-text/80 text-lg leading-relaxed mb-4">
+            Sri Lakshmi Ammavari Catering Services carries forward a family tradition of catering spanning three generations. Built on dedication, traditional cooking and heartfelt hospitality, our family has proudly served memorable celebrations and special occasions. Our journey reflects a passion for authentic Andhra cuisine and a commitment to making every occasion special.
+          </p>
+          <p class="text-dark-text/80 text-base sm:text-lg leading-relaxed">
+            Our experience includes serving gatherings of up to 10,000 people. Today, G. Harsha carries forward his late father’s values and vision while building the next chapter of the family business.
+          </p>
+        </div>
+        <div class="grid gap-4">
+          <div class="bg-white p-6 rounded-2xl border border-gold/20 shadow-sm">
+            <h4 class="font-display font-bold text-lg text-dark-text mb-2">Three Generations of Catering Heritage</h4>
+            <p class="text-dark-text/70 text-sm">A family tradition spanning three generations of dedication and traditional cooking.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-gold/20 shadow-sm">
+            <h4 class="font-display font-bold text-lg text-dark-text mb-2">Catering for Up to 10,000 People</h4>
+            <p class="text-dark-text/70 text-sm">Experience serving large gatherings of up to 10,000 people at memorable celebrations.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-gold/20 shadow-sm">
+            <h4 class="font-display font-bold text-lg text-dark-text mb-2">Managed by G. Harsha</h4>
+            <p class="text-dark-text/70 text-sm">Carrying forward the values and vision of his late father, building the next chapter of Sri Lakshmi Ammavari Catering Services.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FAQ ========================= -->
+  <section id="faq" class="bg-white py-20 section-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 reveal reveal-delay-1">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-dark-text mb-4">Frequently Asked Questions</h2>
+        <p class="text-dark-text/70">Everything you need to know about our catering services.</p>
+      </div>
+
+      <div class="space-y-3" id="faqAccordion">
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">What types of catering services do you provide?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            We provide traditional Guntur-style Andhra catering for weddings, receptions, birthdays, engagement functions, housewarming ceremonies, religious functions, festival catering, corporate catering and family functions — both vegetarian and non-vegetarian, for small and large events.
+          </div>
+        </details>
+
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal reveal-delay-2" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">Do you provide vegetarian and non-vegetarian catering?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            Yes, we offer both vegetarian and non-vegetarian catering options. Our vegetarian menu features traditional Andhra meals on banana leaves, and our non-vegetarian menu includes chicken, mutton, fish and prawn preparations. Please let us know your preference when you enquire on WhatsApp.
+          </div>
+        </details>
+
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal reveal-delay-3" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">Can I enquire about wedding catering?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            Yes, we provide both vegetarian and non-vegetarian wedding catering services. You can send us a message on WhatsApp with your wedding date, venue and guest count for more details.
+          </div>
+        </details>
+
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal reveal-delay-2" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">Do you accept birthday and family function orders?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            Yes, we cater to birthday parties and all family functions. Kindly reach out to us on WhatsApp to discuss your requirements.
+          </div>
+        </details>
+
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal reveal-delay-3" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">How can I request a catering quotation?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            Use the contact form on this page or message us directly on WhatsApp at 9949295623 with your event details. We will get back to you with a quotation.
+          </div>
+        </details>
+
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal reveal-delay-2" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">How can I confirm availability for my event?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            Please share your event date with us on WhatsApp so we can check availability and confirm your booking.
+          </div>
+        </details>
+
+        <details class="faq-item bg-white rounded-xl border border-gold/15 overflow-hidden group reveal reveal-delay-3" data-faq>
+          <summary class="flex justify-between items-center px-6 py-4 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-gold">
+            <span class="font-medium text-dark-text">How can I contact the catering team?</span>
+            <i class="fas fa-chevron-down text-maroon transition-transform duration-300"></i>
+          </summary>
+          <div class="px-6 pb-5 text-dark-text/80 text-sm leading-relaxed border-t border-gold/10">
+            You can call us at 9949295623 or 8179864623, or chat with us on WhatsApp. Managed by G. Harsha.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CONTACT ========================= -->
+  <section id="contact" class="bg-cream py-20 section-border relative">
+    <div class="corner-accent tl"></div>
+    <div class="corner-accent br"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-start">
+        <!-- Contact info -->
+        <div class="lg:order-2 reveal reveal-delay-1">
+          <div class="bg-maroon p-8 lg:p-12 rounded-2xl text-white relative overflow-hidden">
+            <div class="relative z-10 space-y-6">
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-gold mb-2">Get in Touch</h2>
+              <p class="text-cream/90">Managed by G. Harsha</p>
+
+              <div class="space-y-5">
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-gold text-dark-text flex items-center justify-center text-lg flex-shrink-0 shadow-lg">
+                    <i class="fas fa-phone"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-cream/70 uppercase tracking-wider font-semibold">Call Us</p>
+                    <a href="tel:+919949295623" class="block text-white font-medium hover:text-gold transition-colors">9949295623</a>
+                    <a href="tel:+918179864623" class="block text-white font-medium hover:text-gold transition-colors mt-1">8179864623</a>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-gold text-dark-text flex items-center justify-center text-lg flex-shrink-0 shadow-lg">
+                    <i class="fab fa-whatsapp"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-cream/70 uppercase tracking-wider font-semibold">WhatsApp Enquiry</p>
+                    <a href="https://wa.me/919949292563" target="_blank" rel="noopener noreferrer" class="block text-white font-medium hover:text-gold transition-colors">WhatsApp Us</a>
+                  </div>
+                </div>
+              </div>
+
+              <a href="https://wa.me/919949292563?text=Hello%20Sri%20Lakshmi%20Ammavari%20Catering%20Services,%20I%20would%20like%20to%20enquire%20about%20your%20catering%20services.%20Please%20share%20the%20details." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 px-6 py-3 bg-gold text-dark-text rounded-xl font-semibold hover:bg-[#b8860b] transition-all shadow-lg hover:shadow-gold transform hover:-translate-y-1">
+                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="mt-10 grid grid-cols-2 sm:grid-cols-2 gap-6">
+            <a href="tel:+919949295623" class="bg-maroon text-white px-6 py-4 rounded-xl font-semibold text-center hover:bg-burgundy transition-all flex items-center justify-center gap-2">
+              <i class="fas fa-phone"></i> Call: 9949295623
+            </a>
+            <a href="tel:+918179864623" class="bg-maroon text-white px-6 py-4 rounded-xl font-semibold text-center hover:bg-burgundy transition-all flex items-center justify-center gap-2">
+              <i class="fas fa-phone"></i> Call: 8179864623
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="lg:order-1 reveal reveal-delay-2">
+          <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gold/20 shadow-md max-w-md sm:max-w-none mx-auto">
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-dark-text mb-2">Catering Enquiry</h2>
+            <p class="text-dark-text/70 text-sm mb-8">Tell us about your event and we will get back to you on WhatsApp.</p>
+
+            <form id="contactForm" novalidate class="space-y-5">
+              <div>
+                <label class="block text-sm font-medium text-dark-text mb-2">Event Type <span class="text-maroon">*</span></label>
+                <select id="eventType" required class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all">
+                  <option value="">Select event type</option>
+                  <option>Wedding Catering</option>
+                  <option>Reception Catering</option>
+                  <option>Birthday Catering</option>
+                  <option>Engagement Function</option>
+                  <option>Housewarming Ceremony</option>
+                  <option>Religious Function</option>
+                  <option>Festival Catering</option>
+                  <option>Corporate Catering</option>
+                  <option>Family Function</option>
+                </select>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-medium text-dark-text mb-2">Event Date <span class="text-maroon">*</span></label>
+                  <input type="date" id="eventDate" required class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all">
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-dark-text mb-2">Guest Count <span class="text-maroon">*</span></label>
+                  <input type="number" id="guestCount" min="1" required class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all" placeholder="e.g. 100">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-dark-text mb-2">Customer Name <span class="text-maroon">*</span></label>
+                <input type="text" id="customerName" required class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all" placeholder="Your full name">
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-dark-text mb-2">Phone Number <span class="text-maroon">*</span></label>
+                <input type="tel" id="customerPhone" required class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all" placeholder="+91 99492 95623">
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-dark-text mb-2">Event Location <span class="text-maroon">*</span></label>
+                <input type="text" id="eventLocation" required class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all" placeholder="Venue / city / area">
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium text-dark-text mb-2">Additional Requirements</label>
+                <textarea id="requirements" rows="3" class="w-full px-4 py-3 bg-white border border-gold/30 rounded-xl text-dark-text focus:ring-2 focus:ring-gold outline-none transition-all" placeholder="Any special menu or service requests..."></textarea>
+              </div>
+
+              <div class="pt-2">
+                <button type="submit" id="submitBtn" class="w-full px-6 py-4 bg-maroon text-white rounded-xl font-semibold text-lg hover:bg-burgundy transition-all shadow-lg hover:shadow-gold transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                  <span>Send Enquiry via WhatsApp</span>
+                  <i class="fab fa-whatsapp"></i>
+                </button>
+                <p id="formMsg" class="mt-3 text-sm text-center hidden"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-maroon py-10 border-t border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center space-y-4">
+        <div class="flex items-center justify-center gap-3">
+          <img src="assets/logo.png" alt="Sri Lakshmi Ammavari Catering Services logo" class="w-16 h-12 object-cover object-center rounded-md border border-gold/40">
+          <span class="font-display font-bold text-lg text-cream">Sri Lakshmi Ammavari Catering Services</span>
+        </div>
+        <p class="text-cream/70 text-sm">Continuing a Legacy • Serving with Tradition.</p>
+        <p class="text-cream/70 text-sm">Managed by G. Harsha • Traditional Guntur Andhra Catering</p>
+        <p class="text-cream/60 text-xs">Vegetarian &amp; Non-Vegetarian Catering • Enquire on WhatsApp</p>
+        <p class="text-cream/50 text-xs mt-4">&copy; 2026 Sri Lakshmi Ammavari Catering Services. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= FLOATING WHATSAPP ========================= -->
+  <a href="https://wa.me/919949292563" target="_blank" rel="noopener noreferrer" id="floatWhatsApp" class="fixed bottom-6 right-6 z-[70] w-14 h-14 md:w-16 md:h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-2xl hover:scale-110 hover:shadow-[#25D366]/50 transition-all transform" aria-label="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp text-2xl md:text-3xl text-white"></i>
+    <span class="absolute -right-10 bottom-1/2 transform translate-y-1/2 bg-dark-text text-white text-xs px-3 py-1.5 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">Chat on WhatsApp</span>
+  </a>
+
+  <!-- ========================= BACK TO TOP ========================= -->
+  <button id="backToTop" class="fixed bottom-6 left-6 z-[70] w-12 h-12 md:w-14 md:h-14 bg-maroon text-white rounded-full flex items-center justify-center shadow-lg opacity-0 translate-y-20 pointer-events-none transition-all hover:bg-burgundy" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // WhatsApp number (international Indian format)
+    const WHATSAPP_NUMBER = '919949292563';
+
+    // Navigation active state on scroll
+    const navLinks = document.querySelectorAll('.nav-link');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+    const sections = document.querySelectorAll('section[id]');
+
+    function setActiveNav() {
+      let current = '';
+      sections.forEach(section => {
+        const top = window.scrollY;
+        const offset = section.offsetTop - 150;
+        const height = section.offsetHeight;
+        const id = section.getAttribute('id');
+        if (top >= offset && top < offset + height) {
+          current = id;
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('nav-active', 'text-maroon');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('nav-active', 'text-maroon');
+        }
+      });
+
+      mobileLinks.forEach(link => {
+        link.classList.remove('text-maroon');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('text-maroon');
+        }
+      });
+    }
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      setActiveNav();
+      if (window.scrollY > 50) {
+        navbar.classList.add('shadow-md', 'bg-white/95');
+        navbar.classList.remove('border-b');
+      } else {
+        navbar.classList.remove('shadow-md', 'bg-white/95');
+        navbar.classList.add('border-b', 'border-gold/20');
+      }
+
+      // Back to top visibility
+      const btn = document.getElementById('backToTop');
+      if (window.scrollY > 400) {
+        btn.classList.remove('opacity-0', 'translate-y-20', 'pointer-events-none');
+        btn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+      } else {
+        btn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
+        btn.classList.add('opacity-0', 'translate-y-20', 'pointer-events-none');
+      }
+    });
+
+    // Back to top click
+    document.getElementById('backToTop').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Smooth scroll for all anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+          // Close mobile menu
+          const mobileMenu = document.getElementById('mobileMenu');
+          const btn = document.getElementById('mobileMenuBtn');
+          mobileMenu.classList.remove('is-open');
+          menuOpen = false;
+          btn.setAttribute('aria-expanded', 'false');
+          btn.setAttribute('aria-label', 'Open menu');
+          btn.innerHTML = '<i class="fas fa-bars text-xl"></i>';
+        }
+      });
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    let menuOpen = false;
+
+    mobileMenuBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      if (menuOpen) {
+        mobileMenu.classList.add('is-open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        mobileMenuBtn.setAttribute('aria-label', 'Close menu');
+        mobileMenuBtn.innerHTML = '<i class="fas fa-times text-xl"></i>';
+      } else {
+        mobileMenu.classList.remove('is-open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.setAttribute('aria-label', 'Open menu');
+        mobileMenuBtn.innerHTML = '<i class="fas fa-bars text-xl"></i>';
+      }
+    });
+
+    // FAQ accordion (details/summary native - enhanced for accessibility)
+    const faqSummaries = document.querySelectorAll('details summary');
+    faqSummaries.forEach(summary => {
+      summary.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          summary.click();
+        }
+      });
+    });
+
+    // Contact form validation + WhatsApp redirect
+    const contactForm = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formMsg = document.getElementById('formMsg');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const eventType = document.getElementById('eventType').value.trim();
+      const eventDate = document.getElementById('eventDate').value.trim();
+      const guestCount = document.getElementById('guestCount').value.trim();
+      const customerName = document.getElementById('customerName').value.trim();
+      const customerPhone = document.getElementById('customerPhone').value.trim();
+      const eventLocation = document.getElementById('eventLocation').value.trim();
+      const requirements = document.getElementById('requirements').value.trim();
+
+      // Validate required fields
+      if (!eventType || !eventDate || !guestCount || !customerName || !customerPhone || !eventLocation) {
+        formMsg.textContent = 'Please fill in all required fields.';
+        formMsg.classList.remove('hidden', 'text-green-700');
+        formMsg.classList.add('text-red-600', 'block');
+        return;
+      }
+
+      // Build pre-filled WhatsApp message
+      const message = `Hello Sri Lakshmi Ammavari Catering Services,\n\nI would like to request a catering quotation.\n\nEvent Type: ${eventType}\nEvent Date: ${eventDate}\nCustomer Name: ${customerName}\nPhone: ${customerPhone}\nGuest Count: ${guestCount}\nEvent Location: ${eventLocation}\nAdditional Requirements: ${requirements || 'None'}\n\nPlease share the details.`;
+
+      const encodedMessage = encodeURIComponent(message);
+      const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
+      // Button loading state
+      const originalHtml = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<span>Opening WhatsApp...</span><i class="fas fa-circle-notch fa-spin"></i>';
+      submitBtn.disabled = true;
+
+      formMsg.classList.add('hidden');
+
+      setTimeout(() => {
+        window.open(whatsappUrl, '_blank');
+        submitBtn.innerHTML = originalHtml;
+        submitBtn.disabled = false;
+        contactForm.reset();
+        formMsg.textContent = 'Enquiry ready! WhatsApp opened in a new tab.';
+        formMsg.classList.remove('hidden', 'text-red-600');
+        formMsg.classList.add('text-green-700', 'block');
+      }, 600);
+    });
+
+    // Scroll reveal animations
+    const observerOptions = { threshold: 0.12, rootMargin: '0px 0px -60px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Initialize active nav on load
+    setActiveNav();
+  </script>
+</body>
+</html>
